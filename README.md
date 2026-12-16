@@ -12,7 +12,7 @@ Futura desenvolvedora em formação em Análise e Desenvolvimento de Sistemas na
 
 🎯 Busco uma oportunidade de estágio em tecnologia para transformar estudos em projetos reais.
 
-💬 Inglês avançado · São Paulo, Brasil
+💬 Inglês Intermediário · São Paulo, Brasil
 
 <!--
 **laurascoralick/laurascoralick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
