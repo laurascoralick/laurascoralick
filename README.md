@@ -1,5 +1,5 @@
 ![Header dark academia da Laura](header.jpg)
-# Oi, eu sou a Laura 👋
+# Oi, eu sou a Laura 🖤
 
 Futura desenvolvedora em formação em Análise e Desenvolvimento de Sistemas na FGV. Minha trajetória também passa por História, educação, pesquisa e museus, e é dessa mistura que vem meu jeito de organizar, comunicar e cuidar dos detalhes.
 
