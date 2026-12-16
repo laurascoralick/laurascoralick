@@ -1,4 +1,17 @@
-## Hi there 👋
+# Oi, eu sou a Laura 👋
+
+Futura desenvolvedora em formação em Análise e Desenvolvimento de Sistemas na FGV. Minha trajetória também passa por História, educação, pesquisa e museus, e é dessa mistura que vem meu jeito de organizar, comunicar e cuidar dos detalhes.
+
+🛠️ **Ferramentas:** Python · SQL · HTML/CSS · Excel · Canva
+
+📌 **Projetos:**
+- ⚓ **Batalha Naval** — jogo em Python com tabuleiro 6×6 e ranking dos 10 melhores resultados, projeto final de Introdução à Programação
+- 📚 **Mini Biblioteca** — catálogo de livros e categorias com Python e interface web
+- 🎧 **SIDE A** — reprodutor de música offline em desenvolvimento
+
+🎯 Busco uma oportunidade de estágio em tecnologia para transformar estudos em projetos reais.
+
+💬 Inglês avançado · São Paulo, Brasil
 
 <!--
 **laurascoralick/laurascoralick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
