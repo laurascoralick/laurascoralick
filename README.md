@@ -6,7 +6,7 @@ Futura desenvolvedora em formação em Análise e Desenvolvimento de Sistemas na
 🛠️ **Ferramentas:** Python · SQL · HTML/CSS · Excel · Canva
 
 📌 **Projetos:**
-- ⚓ **Batalha Naval** — jogo em Python com tabuleiro 6×6 e ranking dos 10 melhores resultados, projeto final de Introdução à Programação
+- ⚓ **[Batalha Naval](https://github.com/laurascoralick/batalha-naval)** — jogo em Python com tabuleiro 6×6 e ranking dos 10 melhores resultados, projeto final de Introdução à Programação
 - 📚 **Mini Biblioteca** — catálogo de livros e categorias com Python e interface web
 - 🎧 **SIDE A** — reprodutor de música offline em desenvolvimento
 
